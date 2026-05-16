@@ -1,0 +1,14 @@
+.next
+node_modules
+dist
+coverage
+tmp
+output
+.env
+.env*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+*.tsbuildinfo
